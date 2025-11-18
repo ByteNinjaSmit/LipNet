@@ -1,0 +1,5 @@
+lip/
+.env
+.venv
+data/
+*.zip
